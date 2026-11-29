@@ -1,10 +1,33 @@
 {
   "name": "opencode-inbox-compact",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "private": true,
   "type": "module",
-  "description": "OpenCode GUI plugin: one-line compact session rows for the Inbox interface layout",
+  "description": "OpenCode GUI plugin: one-line compact session rows for the Inbox interface layout, plus an opt-in Unread section that collects sessions with unread messages",
   "exports": {
-    "./gui-experimental": "./src/gui.cjs"
+    "./gui-experimental": "./gui-experimental.cjs"
+  },
+  "files": [
+    "gui-experimental.cjs",
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "vite build && cp dist/gui-experimental.cjs gui-experimental.cjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node test/unit.mjs",
+    "ci": "npm run typecheck && npm run build && npm run test && npm run check:dom",
+    "check:dom": "node ../opencode-plugin-dom/scripts/check-dom.mjs src ."
+  },
+  "devDependencies": {
+    "@opencode/plugin": "^2.3.0",
+    "solid-js": "^1.9.18",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.6",
+    "vite-plugin-solid": "^2.11.15"
+  },
+  "dependencies": {
+    "opencode-plugin-dom": "file:../opencode-plugin-dom"
   }
 }
