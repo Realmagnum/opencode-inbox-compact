@@ -4,6 +4,22 @@
   "private": true,
   "type": "module",
   "description": "OpenCode GUI plugin: one-line compact session rows for the Inbox interface layout, plus an opt-in Unread section that collects sessions with unread messages",
+  "author": "Realmagnum <realmagnum@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Realmagnum/opencode-inbox-compact.git"
+  },
+  "homepage": "https://github.com/Realmagnum/opencode-inbox-compact#readme",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "opencode-gui",
+    "inbox",
+    "sidebar",
+    "sessions"
+  ],
   "exports": {
     "./gui-experimental": "./gui-experimental.cjs"
   },
