@@ -1,5 +1,14 @@
 # opencode-inbox-compact
 
+> [!NOTE]
+> **Legacy / Frozen (OpenCode Desktop `<= 2.5.1` Electron only)**
+>
+> Starting with **OpenCode Desktop `2.6.0` (Rune / Psychoscript)**, Electron/Chromium DOM was removed and legacy `.cjs` GUI bundles are no longer loaded. Both features of this plugin are now **built into OpenCode Desktop 2.6.0+**:
+> - **Single-line compact rows (`28 pt`)**: Sidebar *List Options* → disable `Time`, `Project`, and `Server` row metadata.
+> - **Unread section**: Sidebar *List Options* → *Group by → Status* (places `Needs you` with Questions, Approvals, Failed, and Unread sessions at the top).
+>
+> **Для OpenCode Desktop `<= 2.5.1` (Electron):** в `2.6.0+` плагин не загружается; компактные однострочные записи (`28 pt`) включаются через *List Options* (отключить `Time`/`Project`/`Server`), а секция непрочитанных — через *Group by → Status* (`Needs you`).
+
 GUI-плагин OpenCode: однострочные компактные записи сессий в сайдбаре для
 раскладки интерфейса **Inbox** + иконка-переключатель 28×28 в шапке сайдбара,
 рядом с иконками других плагинов, и опциональный раздел **«Непрочитанные»**.
